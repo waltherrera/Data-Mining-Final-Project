@@ -3,7 +3,7 @@
   README
 ================================================================================
 
-Project Team: Inzwi Zunga, Walter Hernandez, Emmanuel Williams, Colby Papadakis
+Project Team: Inzwi Zunga, Walter Herrera, Emmanuel Williams, Colby Papadakis
 
 
 OVERVIEW
